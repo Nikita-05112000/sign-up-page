@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+    }
+    body{
+      background-color: rgb(26, 75, 150);
+      color:rgb(24, 22, 22);
+      font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      height: 500px;
+      
+    }
+    form{
+      align-items: center;
+      border: none;
+      border-radius: 25px;
+      margin: 7% auto;
+      background-color: rgb(199, 207, 228);
+      padding: 30px 30px 30px 30px;
+      height: 410px;
+      width: 500px;
+      box-shadow:rgb(116, 128, 139) 2px 2px 2px 2px;
+    }
+    button{
+      height: 30px;
+      width: 100px;
+      border: none ;
+      box-shadow:rgb(128, 134, 140) 2px 2px 2px 2px;
+      border-radius: 20px;
+      text-align: center;
+      color: #fff;
+      background-color: rgb(57, 57, 181);
+      margin: 15px;
+
+    }
+    #btn{
+      text-align: left;
+      margin: 10px 150px;
+    }
+    #a{
+      border: 2px black solid;
+    }
+
+    label{
+     text-align: left;
+    } 
+    #box{
+      border: none;
+      border-radius:20px;
+      padding: 10px;
+      width: 200px;
+    }
+    /* .detail{
+      flex-direction: column;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 10px;
+    } */
+    #detail{
+      align-items: leftSS;
+    }
+    
+
+    #img{
+      margin-left: 500px;
+    }
+    
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+
+  
+  <form action="/HR Project/sign-up-page.html">
+    <h2><b>Sign up</b></h2>
+
+    <p>Already have an account? <a href="#">Login here</a></p>
+
+    <br><br>
+
+<span class="detail">
+    
+    <span class="input">
+      <span id="detail">
+         <label for="name">Name</label>
+      </span>
+     
+      <input type="text" placeholder="Enter your name here" id="box" id="name" style=" margin-left: 200px;" >
+    </span>
+    
+    <br><br>
+
+    <span class="input">
+      <span id="detail">
+        <label for="e-mail">Email id</label>
+      </span>
+
+      <input type="email"  id="box" name="e-mail" id="e-mail" placeholder="Enter your email id here" style=" margin-left: 188px;">
+    </span>
+    
+    <br><br>
+
+    <span class="input">
+      <span id="detail">
+        <label for="password">Password</label>
+      </span>
+      
+      <input style=" margin-left: 180px;" id="box" type="text" name="password" id="password" placeholder="Enter your password here">
+    </span>
+  </span>
+
+    <!-- <span id="img">
+      <img src="login-image.png" style="height: 200px;
+      width: 200px; background-color: #fff;" alt="">
+    </span>
+     -->
+<br><br>
+
+    <input type="checkbox" name="" id="a">
+    <label for="a">By Signing up you agree to review updates and special Offers</label>
+
+    <br><br>
+
+    <div id="btn">
+       <button type="submit">Submit</button>
+    </div>
+   
+  </form>
+
+  </div>
+</body>
+</html>
